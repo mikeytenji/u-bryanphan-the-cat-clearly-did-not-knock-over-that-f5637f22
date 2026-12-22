@@ -91,4 +91,14 @@ function main() {
   );
 }
 
+// Reading the picture, for anyone who arrived after the incident:
+// the cat is the still point of the scene and everything else accuses
+// him. The mug is on its side, not upright where a careful cat would
+// have left it. The coffee is still moving, so whatever happened, it
+// happened seconds ago. His paw is raised mid-gesture, the universal
+// sign for "I was just about to explain". And the single drop on his
+// chin is the detail no alibi survives: innocent cats do not wear the
+// evidence. The croissant, untouched on its plate, keeps the staging
+// calm and domestic, which is exactly what makes the spill funny.
+
 main();
