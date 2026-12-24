@@ -1,8 +1,9 @@
-// It Was Already Like That
-// A single square picture entry: an orange tabby sits bolt upright beside
-// a red mug that has somehow ended up on its side, coffee pooling across
-// the table and one guilty drop hanging from his chin. He has never seen
-// that mug before in his life.
+// Both Paws Up, Still Innocent
+// A single square picture entry: an orange tabby sits bolt upright on a
+// kitchen table with both front paws thrown high in surrender, clean
+// pink pads facing the viewer, beside a big red mug that has somehow
+// ended up on its side with coffee pooling across the wood. These paws
+// touched nothing, and he has never seen that mug before in his life.
 //
 // This program ships the artwork. It locates entry.png beside itself,
 // validates the PNG signature, the exact 1024x1024 dimensions recorded in
@@ -94,11 +95,11 @@ function main() {
 // Reading the picture, for anyone who arrived after the incident:
 // the cat is the still point of the scene and everything else accuses
 // him. The mug is on its side, not upright where a careful cat would
-// have left it. The coffee is still moving, so whatever happened, it
-// happened seconds ago. His paw is raised mid-gesture, the universal
-// sign for "I was just about to explain". And the single drop on his
-// chin is the detail no alibi survives: innocent cats do not wear the
-// evidence. The croissant, untouched on its plate, keeps the staging
-// calm and domestic, which is exactly what makes the spill funny.
+// have left it. The coffee is still spreading, so whatever happened,
+// it happened seconds ago. Both paws are thrown high in surrender,
+// clean pink pads facing the viewer: the universal sign for "these
+// paws touched nothing". The huge eyes and tiny downturned mouth do
+// the pleading, and the calm teal kitchen behind him keeps the
+// staging domestic, which is exactly what makes the spill funny.
 
 main();

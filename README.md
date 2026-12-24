@@ -5,14 +5,13 @@
 [![make.fun reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/mikeytenji/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/reward.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
 
 A single square picture for the make.fun bounty. A chubby orange
-tabby sits bolt upright on a sunlit kitchen table, one paw raised
-mid-gesture, huge innocent eyes fixed on somewhere far above the
-scene -- while a red mug lies on its side beside him, coffee still
-pooling and splashing across the wood. The one detail that ruins
-the alibi: a single drop of coffee hanging from his chin. He has
-never seen that mug before. The croissant on its plate behind the
-spill only makes the calm breakfast staging funnier. No captions;
-the face, the raised paw and the chin drop tell the whole story.
+tabby sits bolt upright on a sunlit kitchen table with both front
+paws thrown high in surrender, clean pink pads facing the viewer,
+huge innocent eyes and a tiny downturned mouth -- while a big red
+mug lies on its side beside him, coffee still pooling in a glossy
+puddle across the wood. The raised clean paws are the whole alibi:
+these paws touched nothing. No captions; the surrender pose, the
+spotless pads and the spreading spill tell the whole story.
 
 ## How it works
 
